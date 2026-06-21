@@ -1,0 +1,13 @@
+.next/
+node_modules/
+dist/
+
+.env
+.env*.local
+
+*.log
+npm-debug.log*
+tsconfig.tsbuildinfo
+
+public/uploads/*
+!public/uploads/.gitkeep

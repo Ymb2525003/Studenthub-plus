@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(0, 194, 168, 0.18), transparent 32%),
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.14), transparent 28%),
+    linear-gradient(180deg, #07131f 0%, #08111b 100%);
+  min-height: 100vh;
+}
+
+* {
+  border-color: theme("colors.border");
+}
+
+.glass {
+  background: rgba(13, 29, 45, 0.72);
+  backdrop-filter: blur(16px);
+}
+
+.page-shell {
+  @apply mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8;
+}
+
+.grid-fade > * {
+  opacity: 0;
+  animation: fadeUp 0.45s ease-out forwards;
+}
+
+.grid-fade > *:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.grid-fade > *:nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.grid-fade > *:nth-child(4) {
+  animation-delay: 0.18s;
+}
